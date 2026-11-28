@@ -1,0 +1,41 @@
+Sound effects
+=============
+
+Every sound effect in this game is built from recordings dedicated to the public
+domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+Crediting is optional; we do it anyway. Thank you to everyone below.
+
+Base layer (tools/audio/build_audio.py): UI, cards, hits, blocks, enemy moves
+  Kenney (www.kenney.nl): Impact Sounds, RPG Audio, Casino Audio, Interface
+  Sounds, Music Jingles.
+
+Second layer (tools/audio/build_audio_extra.py): status effects, spell impacts,
+creature noises, hero noises
+  untamedpixels, "150 Combat Sound Effects" (opengameart.org/content/150-combat-sound-effects),
+    which collects: lentikula "Basic Spell Impacts", "Druid Spell Impacts" and
+    "Healing Spell Impacts"; Kenney "RPG Audio"; Kronbits "200 Free SFX";
+    CoMiGo "Bleeps and Bloops" (all CC0)
+  rubberduck: "80 CC0 RPG SFX", "40 CC0 water / splash / slime SFX",
+    "25 CC0 mud SFX", "75 CC0 breaking / falling / hit SFX",
+    "100 CC0 metal and wood SFX", "100 CC0 SFX", "100 CC0 SFX #2"
+  artisticdude, "RPG Sound Pack" (creature voices: giant, ogre, guttural
+    beast, shade, slime, beetle, wolfman)
+  qubodup (Iwan Gabovitch), 43 swoosh recordings (public domain / CC0)
+  Zane Little Music, "Fleshy Bone Break/Snap SFX"
+  EZduzziteh, "Squish Sounds Effects"
+  fvcalderan, "Insect Sounds" and "Boar"
+  troutsneeze, "Dog-O SFX"
+  laleksic, "Various Sound Effects"
+  LokiF, swamp sounds (insect wings)
+  Sparklin Labs / Pixel-boy, "Superpowers asset packs" (dinosaur cries)
+
+Where the files came from: the OpenGameArt originals, through these public
+GitHub mirrors, each of which records the licence and the source page:
+  github.com/zuujis-cc0/opengameart-sound-effect (and -3, -8)
+  github.com/EternityForest/Free-SFX
+  github.com/Mcamento8/open-game-sfx-index
+
+Each event mixes, re-pitches and trims several of these recordings, then levels
+the result by loudness. Rebuild with:
+  python tools/audio/build_audio.py <folder with the unzipped Kenney packs>
+  python tools/audio/build_audio_extra.py <folder with the mirror checkouts>

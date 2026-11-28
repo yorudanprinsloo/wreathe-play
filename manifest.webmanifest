@@ -1,0 +1,14 @@
+{
+  "name": "The Wreathe",
+  "short_name": "The Wreathe",
+  "description": "A co-op deckbuilding roguelike for 1 to 4 players.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0806",
+  "theme_color": "#0b0806",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

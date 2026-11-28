@@ -1,0 +1,15 @@
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons:
+By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+
+Ammeret (and the title screen)
+"Teller of the Tales": title, intro and lobby
+"Thatched Villagers": the map between fights
+"Crossing the Chasm": battles
+"Five Armies": elite and boss fights
+
+Vey
+"Enchanted Valley": the map between fights
+"Hidden Agenda": battles
+"Volatile Reaction": elite fights and the Inkwyrm
+
+Files were loudness-normalised (about -17 LUFS) and re-encoded; otherwise unchanged.
