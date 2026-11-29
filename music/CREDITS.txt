@@ -13,3 +13,18 @@ Vey
 "Volatile Reaction": elite fights and the Inkwyrm
 
 Files were loudness-normalised (about -17 LUFS) and re-encoded; otherwise unchanged.
+
+Orrun
+"Deep Haze": the map between fights
+"Interloper": battles
+"Clash Defiant": elite fights and the Foreman
+
+Sael
+"Gregorian Chant": the map between fights
+"Lightless Dawn": battles
+"Rites": elite fights and the Choir of One
+
+Kethra
+"Oppressive Gloom": the map between fights
+"Killers": battles
+"Unholy Knight": elite fights and the Firstborn Pup
