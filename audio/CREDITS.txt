@@ -29,6 +29,31 @@ creature noises, hero noises
   LokiF, swamp sounds (insect wings)
   Sparklin Labs / Pixel-boy, "Superpowers asset packs" (dinosaur cries)
 
+Third layer (tools/audio/build_audio_dungeons.py): Vey, Orrun, Sael and Kethra
+creatures (attacks, voices, deaths), struck metal/shell/paper/ink/brine/glass/
+flesh, the other heroes' Block, Exhaust, fusion, upgrades, Gifts and removal
+  Kenney (www.kenney.nl): Impact Sounds, Sci-Fi Sounds, RPG Audio
+  faxcorp, "Electricity Game Sound Pack"
+  rubberduck (packs above, plus "100 CC0 SFX" machines, gongs and bells)
+  laleksic, "Various Sound Effects" (metal grind)
+  Spring Spring, "Steamboat Engine Sound"
+  cogitollc, "Crunch sounds (cucumber)"
+  Zane Little Music, "Deep Bone Crack/Break SFX"
+  Nocturnal_Vanguard, "Ghostly Humming" (wordless)
+  bonebrah, "Dog Growl"
+  MATRIXXX_ (freesound.org/s/516829), "Lion Growl"
+  Eldritch Grim, "The Messy Feast", "Ripping Into Meat", "Monster Ripping Into Fish"
+  Technopeasant, "Baby Animals - Sounds Pack" (pitched down for the Firstborn Pup)
+  MouseBYTE, "Chimey UI Sounds"
+  JaggedStone, "Magic Spell SFX"
+  Owlish, "Sound Effects Pack"
+  fvcalderan, "52 CC0 drums and synths" (low kick layered under hits)
+  William Hector, "Horde War Drums Loop" (enemy turn drum)
+
+Every file is mastered the same way (tools/audio/finish.py): a little more low
+end, the harsh 3 kHz and fizzy top eased off, a soft limiter, and high-quality
+VBR MP3 at 44.1 kHz.
+
 Where the files came from: the OpenGameArt originals, through these public
 GitHub mirrors, each of which records the licence and the source page:
   github.com/zuujis-cc0/opengameart-sound-effect (and -3, -8)
@@ -39,3 +64,6 @@ Each event mixes, re-pitches and trims several of these recordings, then levels
 the result by loudness. Rebuild with:
   python tools/audio/build_audio.py <folder with the unzipped Kenney packs>
   python tools/audio/build_audio_extra.py <folder with the mirror checkouts>
+  python tools/audio/build_audio_dungeons.py <folder with the mirror checkouts>
+(build_audio.py also takes the mirrors folder as a second argument for its low
+layers; the Kenney packs are mirrored at open-game-sfx-index/audio.)
