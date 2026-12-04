@@ -50,13 +50,31 @@ flesh, the other heroes' Block, Exhaust, fusion, upgrades, Gifts and removal
   fvcalderan, "52 CC0 drums and synths" (low kick layered under hits)
   William Hector, "Horde War Drums Loop" (enemy turn drum)
 
-Every file is mastered the same way (tools/audio/finish.py): a little more low
+Fourth layer (tools/audio/build_audio_pro.py): the sounds you hear most (hits,
+Block, cards, buttons, turns, healing, rewards, victory and defeat) and the
+enemy buffs and debuffs (Fury, Sapped, Cracked, Exposed, Mend, Shake Off, Barbs,
+Off Balance), rebuilt from studio recordings
+  "Oculus Audio Pack 01" by Oculus VR, LLC
+    (https://developers.meta.com/vr/downloads/package/oculus-audio-pack-1/),
+    licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+    Files renamed to the UCS naming convention; OGG previews transcoded from
+    the original WAVs (via github.com/facebookincubator/Meta-open-sound).
+    We cut, layer, re-pitch, filter and level them.
+  Medieval sound effects: weapon impacts and weapon textures (CC0)
+  StarNinjas: shield blocks, coins, monster growls, book page flips (CC0)
+  "Playing card sounds", "Cure magic", "Tree creaking", "Breaking rock",
+    "Bones rattle", "Blacksmith's hammer", "Sack of gold", "Various paper
+    sound effects", "Fire staff sound effects" (LEGIT Audio) (all CC0)
+  Zane Little Music, "Deep Bone Crack/Break SFX" (CC0)
+
+Every older file is mastered the same way (tools/audio/finish.py; the fourth
+layer has its own lighter master in build_audio_pro.py): a little more low
 end, the harsh 3 kHz and fizzy top eased off, a soft limiter, and high-quality
 VBR MP3 at 44.1 kHz.
 
 Where the files came from: the OpenGameArt originals, through these public
 GitHub mirrors, each of which records the licence and the source page:
-  github.com/zuujis-cc0/opengameart-sound-effect (and -3, -8)
+  github.com/zuujis-cc0/opengameart-sound-effect (and -3, -8, -9)
   github.com/EternityForest/Free-SFX
   github.com/Mcamento8/open-game-sfx-index
 
@@ -65,5 +83,7 @@ the result by loudness. Rebuild with:
   python tools/audio/build_audio.py <folder with the unzipped Kenney packs>
   python tools/audio/build_audio_extra.py <folder with the mirror checkouts>
   python tools/audio/build_audio_dungeons.py <folder with the mirror checkouts>
+  python tools/audio/build_audio_pro.py <folder with the mirror checkouts>
+  python tools/audio/levels.py   (per-event loudness table, src/ui/audioLevels.json)
 (build_audio.py also takes the mirrors folder as a second argument for its low
 layers; the Kenney packs are mirrored at open-game-sfx-index/audio.)
