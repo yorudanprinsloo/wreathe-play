@@ -1,30 +1,27 @@
+Music by FarBeyond Studio (https://farbeyond-studio.itch.io/), "Freebies Vol. 1",
+licensed under Creative Commons Attribution 4.0 (http://creativecommons.org/licenses/by/4.0/)
+  "Enchanted Woods": Ammeret map
+  "Mystic Forest": Ammeret battles
+  "Fight The Devil": Ammeret elite and boss fights
+  "Sneaky": Vey battles
+  "Tiefsee": Sael map
+  "Suspense": Sael battles
+  "Winter Ruins": Kethra map
+
+Music by Lisette Amago (https://lisetteamago.itch.io/), "Free Dark Fantasy Music", royalty free
+  "Library of Veles": Vey map
+  "Elkmire Keep": Orrun map
+
+Music by yukiai (https://yukiai.itch.io/), "Boss Battle BGM" (copyright-free game music)
+  "BGM9 Battle Orchestra": Kethra elite fights and the Firstborn Pup
+
 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons:
 By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+  "Teller of the Tales": title, intro and lobby
+  "Volatile Reaction": Vey elite fights and the Inkwyrm
+  "Interloper": Orrun battles
+  "Clash Defiant": Orrun elite fights and the Foreman
+  "Rites": Sael elite fights and the Choir of One
+  "Killers": Kethra battles
 
-Ammeret (and the title screen)
-"Teller of the Tales": title, intro and lobby
-"Thatched Villagers": the map between fights
-"Crossing the Chasm": battles
-"Five Armies": elite and boss fights
-
-Vey
-"Enchanted Valley": the map between fights
-"Hidden Agenda": battles
-"Volatile Reaction": elite fights and the Inkwyrm
-
-Files were loudness-normalised (about -17 LUFS) and re-encoded; otherwise unchanged.
-
-Orrun
-"Deep Haze": the map between fights
-"Interloper": battles
-"Clash Defiant": elite fights and the Foreman
-
-Sael
-"Gregorian Chant": the map between fights
-"Lightless Dawn": battles
-"Rites": elite fights and the Choir of One
-
-Kethra
-"Oppressive Gloom": the map between fights
-"Killers": battles
-"Unholy Knight": elite fights and the Firstborn Pup
+All files were loudness-normalised (about -17 LUFS) and re-encoded; otherwise unchanged.
