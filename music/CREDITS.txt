@@ -12,6 +12,9 @@ Music by Lisette Amago (https://lisetteamago.itch.io/), "Free Dark Fantasy Music
   "Library of Veles": Vey map
   "Elkmire Keep": Orrun map
 
+Music by yukiai (https://yukiai.itch.io/), "Boss Battle BGM" (copyright-free game music)
+  "BGM9 Battle Orchestra": Kethra elite fights and the Firstborn Pup
+
 Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons:
 By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
   "Teller of the Tales": title, intro and lobby
@@ -20,6 +23,5 @@ By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
   "Clash Defiant": Orrun elite fights and the Foreman
   "Rites": Sael elite fights and the Choir of One
   "Killers": Kethra battles
-  "Unholy Knight": Kethra elite fights and the Firstborn Pup
 
 All files were loudness-normalised (about -17 LUFS) and re-encoded; otherwise unchanged.
