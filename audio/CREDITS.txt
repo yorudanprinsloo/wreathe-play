@@ -67,6 +67,13 @@ Off Balance), rebuilt from studio recordings
     sound effects", "Fire staff sound effects" (LEGIT Audio) (all CC0)
   Zane Little Music, "Deep Bone Crack/Break SFX" (CC0)
 
+Fifth layer (tools/audio/build_audio_packs.py): cards, buttons, hits, Block,
+buffs and debuffs, healing and creature noises, used as recorded
+  Olex Mazur, "Card Game SFX Pack" (free for commercial use)
+  "Free Card Game Sounds" (moneywithjjcom.itch.io, royalty-free)
+  Ririsaurus / Atelier Magicae: "Beasts", "Fantasy Monsters", "Monsters Vol.2",
+    "Abyssal Horror SFX Vol.1" (free for commercial use)
+
 Every older file is mastered the same way (tools/audio/finish.py; the fourth
 layer has its own lighter master in build_audio_pro.py): a little more low
 end, the harsh 3 kHz and fizzy top eased off, a soft limiter, and high-quality
