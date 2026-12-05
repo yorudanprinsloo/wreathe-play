@@ -72,7 +72,7 @@ buffs and debuffs, healing and creature noises, used as recorded
   Olex Mazur, "Card Game SFX Pack" (free for commercial use)
   "Free Card Game Sounds" (moneywithjjcom.itch.io, royalty-free)
   Ririsaurus / Atelier Magicae: "Beasts", "Fantasy Monsters", "Monsters Vol.2",
-    "Abyssal Horror SFX Vol.1" (free for commercial use)
+    "Abyssal Horror SFX Vol.1", "Fantasy UI SFX", "Fantasy Vol.2" (free for commercial use)
 
 Every older file is mastered the same way (tools/audio/finish.py; the fourth
 layer has its own lighter master in build_audio_pro.py): a little more low
