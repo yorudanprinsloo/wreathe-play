@@ -1,4 +1,4 @@
-const CACHE = 'wreathe-mobile-mxja75cm';
+const CACHE = 'wreathe-mobile-mxofadru';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys()
