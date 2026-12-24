@@ -1,15 +1,20 @@
-const CACHE = 'wreathe-mobile-my0g7oia';
-self.addEventListener('install', () => self.skipWaiting());
+const CODE = 'wreathe-mobile-my0jk8kd';
+const ART = 'wreathe-mobile-art-c0829a024b';
+self.addEventListener('install', () => {
+  self.skipWaiting();
+  fetch('./', { cache: 'reload' }).catch(() => {});
+});
 self.addEventListener('activate', (e) => e.waitUntil(
   caches.keys()
-    .then((keys) => Promise.all(keys.filter((k) => k.startsWith('wreathe-mobile-') && k !== CACHE).map((k) => caches.delete(k))))
+    .then((keys) => Promise.all(keys.filter((k) => k.startsWith('wreathe-mobile-') && k !== CODE && k !== ART).map((k) => caches.delete(k))))
     .then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== location.origin || req.headers.has('range')) return;
-  if (!/\/(art|audio|assets)\//.test(url.pathname)) return;
-  e.respondWith(caches.open(CACHE).then(async (cache) => {
+  const kind = /\/(art|audio|assets)\//.exec(url.pathname)?.[1];
+  if (!kind) return;
+  e.respondWith(caches.open(kind === 'assets' ? CODE : ART).then(async (cache) => {
     const hit = await cache.match(req);
     if (hit) return hit;
     const res = await fetch(req);
