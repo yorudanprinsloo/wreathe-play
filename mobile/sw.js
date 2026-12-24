@@ -1,5 +1,5 @@
-const CODE = 'wreathe-mobile-my1ft6w0';
-const ART = 'wreathe-mobile-art-fb83e4cbc9';
+const CODE = 'wreathe-mobile-my1hn8ea';
+const ART = 'wreathe-mobile-art-15ce6baf95';
 self.addEventListener('install', () => {
   self.skipWaiting();
   fetch('./', { cache: 'reload' }).catch(() => {});
