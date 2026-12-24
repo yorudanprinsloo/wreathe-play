@@ -15,16 +15,21 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png" />
     <title>The Wreathe: Valley of the Fallen Ones</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Cinzel:wght@600;700;900&display=swap"
-      rel="stylesheet"
-    />
-    <script type="module" crossorigin src="./assets/index-lD0yxGEN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-86mTJJCP.css">
+    <!-- What there is to see while the game itself comes down: the opening card's crest and golden line
+         (src/ui/intro.ts carries on with them in the same place; --s is one pixel of the 1920x1080 stage). -->
+    <style>
+      html, body { margin: 0; background: #050302; }
+      #boot { --s: min(100vw / 1920, 100vh / 1080); position: fixed; inset: 0; z-index: 1; overflow: hidden; background: #050302; }
+      @supports (height: 1dvh) { #boot { --s: min(100dvw / 1920, 100dvh / 1080); } }
+      #boot img { position: absolute; left: 50%; top: 50%; width: calc(340 * var(--s)); transform: translate(-50%, -50%); opacity: .24; filter: blur(calc(1 * var(--s))); animation: boot .5s ease-out both; }
+      #boot i { position: absolute; left: 50%; top: calc(50% + 244 * var(--s)); width: calc(280 * var(--s)); height: calc(3 * var(--s)); transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(242,201,107,.28) 25% 75%, transparent); animation: boot .5s .6s ease-out both; }
+      @keyframes boot { from { opacity: 0; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BtZieAGU.js"></script>
   </head>
   <body>
+    <div id="boot"><img src="./art/ui/emblem.webp" fetchpriority="high" alt="" /><i></i></div>
+    <link rel="stylesheet" crossorigin href="./assets/index-CA70Au6h.css">
     <div id="viewport"><div id="stage"></div></div>
   </body>
 </html>
