@@ -15,6 +15,20 @@
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16.png" />
     <title>The Wreathe: Valley of the Fallen Ones</title>
+    <!-- When the line breaks off (a phone that leaves the house), a browser doesn't ask again for the game's own script or
+         styles. So the page is loaded again, a little later every time. (Everything after that: src/ui/again.ts.) -->
+    <script>
+      addEventListener('error', function broke(e) {
+        if (!/\/assets\/index-/.test(e.target.src || e.target.href)) return;
+        removeEventListener('error', broke, true);
+        const was = history.state, n = was && Date.now() - was.at < 6e5 ? was.n + 1 : 1;
+        if (n > 10) return;
+        history.replaceState({ n, at: Date.now() }, '');
+        const load = () => location.reload();
+        addEventListener('online', load);
+        setTimeout(load, navigator.onLine ? Math.min(n * n, 30) * 1000 : 30000);
+      }, true);
+    </script>
     <!-- What there is to see while the game itself comes down: the opening card's crest and golden line
          (src/ui/intro.ts carries on with them in the same place; --s is one pixel of the 1920x1080 stage). -->
     <style>
@@ -25,7 +39,7 @@
       #boot i { position: absolute; left: 50%; top: calc(50% + 244 * var(--s)); width: calc(280 * var(--s)); height: calc(3 * var(--s)); transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(242,201,107,.28) 25% 75%, transparent); animation: boot .5s .6s ease-out both; }
       @keyframes boot { from { opacity: 0; } }
     </style>
-    <script type="module" crossorigin src="./assets/index-CEu90aN2.js"></script>
+    <script type="module" crossorigin src="./assets/index-Bs5l3AZd.js"></script>
   </head>
   <body>
     <div id="boot"><img src="./art/ui/emblem.webp" fetchpriority="high" alt="" /><i></i></div>
