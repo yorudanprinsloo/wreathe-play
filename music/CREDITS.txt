@@ -25,3 +25,6 @@ By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
   "Killers": Kethra battles
 
 All files were loudness-normalised (about -17 LUFS) and re-encoded; otherwise unchanged.
+
+opening.mp3 and crest.mp3 are not music but the sound of the opening film, which plays
+over "Teller of the Tales". They are credited in ../audio/CREDITS.txt.

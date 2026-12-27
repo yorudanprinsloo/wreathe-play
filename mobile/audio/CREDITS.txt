@@ -67,6 +67,18 @@ Off Balance), rebuilt from studio recordings
     sound effects", "Fire staff sound effects" (LEGIT Audio) (all CC0)
   Zane Little Music, "Deep Bone Crack/Break SFX" (CC0)
 
+The opening's soundtrack (tools/audio/build_opening.py: public/music/opening.mp3
+and crest.mp3): drums, blows, whooshes, bells, thunder, water and creatures from
+the Sonniss GameAudioGDC bundles (sonniss.com/gameaudiogdc), royalty-free and
+without a duty to credit. Thank you to the makers of these libraries:
+  344 Audio, Airborne Sound, Articulated Sounds, Baxter Audio, Bluezone,
+  Bottle Rocket Fx, CB Sound Design, Chris Skyes, Coll Anderson, Epic Stock
+  Media, Federico Soler Fernández, Game Audio Factory, Gregor Quendel,
+  InspectorJ, Ivo Vicic, Mattia Cellotto, Mechanical Wave, Mononeshot, Orbital
+  Emitter, Raconteur Sound, Soundopolis, The Chris Alan, Varazuvi
+  (which recording is whose: search for the names in CLIPS there)
+  A crowd singing "ahh" (the five gods): freesound.org/s/763909 to /763914 (CC0)
+
 Every older file is mastered the same way (tools/audio/finish.py; the fourth
 layer has its own lighter master in build_audio_pro.py): a little more low
 end, the harsh 3 kHz and fizzy top eased off, a soft limiter, and high-quality
